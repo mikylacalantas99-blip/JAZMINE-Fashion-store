@@ -3,29 +3,29 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Admin Order & Inventory Manager | JADE STUDIO</title>
+  <title>Jazmine Admin | Orders & Inventory (PHP)</title>
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
   <header>
     <div class="nav-container">
-      <a href="index.html" class="logo">JADE<span>ADMIN</span></a>
-      <nav><ul><li><a href="index.html">View Live Store</a></li></ul></nav>
+      <a href="index.html" class="logo">JAZ<span>MINE</span> ADMIN</a>
+      <nav><ul><li><a href="index.html">View Jazmine Store</a></li></ul></nav>
     </div>
   </header>
 
   <main class="container">
-    <h2>Customer Orders & GCash Verification</h2>
+    <h2>Jazmine Orders & GCash Verification</h2>
     <div style="overflow-x:auto;">
       <table>
         <thead>
-          <tr><th>Order ID</th><th>Customer</th><th>Items</th><th>Total</th><th>GCash Ref #</th><th>Status</th></tr>
+          <tr><th>Order ID</th><th>Customer</th><th>Items</th><th>Total (PHP)</th><th>GCash Ref #</th><th>Status</th></tr>
         </thead>
         <tbody id="admin-orders-body"></tbody>
       </table>
     </div>
 
-    <h2 style="margin-top:3rem;">Add New Product to Google Drive DB</h2>
+    <h2 style="margin-top:3rem;">Add Product to Jazmine (Peso Price)</h2>
     <form id="add-product-form" style="max-width:500px;background:#fff;padding:1.5rem;border-radius:12px;margin-top:1rem;">
       <div class="form-group"><label>Product Name</label><input type="text" id="p-name" required></div>
       <div class="form-group"><label>Category</label>
@@ -37,7 +37,7 @@
           <option>Bags</option>
         </select>
       </div>
-      <div class="form-group"><label>Price (PHP)</label><input type="number" id="p-price" required></div>
+      <div class="form-group"><label>Price in Peso (₱ / PHP)</label><input type="number" step="0.01" id="p-price" required></div>
       <div class="form-group"><label>Stock Quantity</label><input type="number" id="p-stock" required></div>
       <div class="form-group"><label>Image URL</label><input type="url" id="p-img" required></div>
       <div class="form-group"><label>Short Description</label><input type="text" id="p-desc" required></div>

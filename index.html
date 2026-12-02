@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JADE Fashion Studio | Clothes, Footwear, Headwear, Accessories & Bags</title>
+  <meta name="description" content="Shop curated fashion clothes, footwear, headwear, accessories, and bags in the Philippines. Fast, secure GCash checkout with Jade Pagnanawon.">
+  <meta name="keywords" content="Philippine fashion store, clothes, footwear, headwear, accessories, bags, GCash shopping, Tagum fashion">
+  <meta property="og:title" content="JADE Fashion Studio — Everyday Luxury">
+  <meta property="og:description" content="Curated apparel, footwear, headwear, bags & accessories with instant GCash checkout.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ClothingStore",
+    "name": "JADE Fashion Studio",
+    "founder": "Jade Pagnanawon",
+    "telephone": "+63-918-644-5435",
+    "paymentAccepted": "GCash",
+    "address": { "@type": "PostalAddress", "addressLocality": "Tagum City", "addressRegion": "Davao del Norte", "addressCountry": "PH" }
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">JADE<span>STUDIO</span></a>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="products.html">Shop</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><button id="open-cart" class="cart-btn">Bag (<span class="cart-count">0</span>)</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Elevate Your Everyday Wardrobe</h1>
+    <p>Discover curated Fashion Clothes, Footwear, Headwear, Accessories, and Bags crafted for modern Filipino style.</p>
+    <a href="products.html" class="btn">Shop Full Collection</a>
+  </section>
+
+  <main class="container">
+    <h2 class="section-title">Featured Arrivals</h2>
+    <p class="section-sub">Handpicked pieces across all five fashion categories</p>
+    <div id="product-grid" class="grid" data-featured="true"></div>
+
+    <section style="margin-top:4rem;">
+      <h2 class="section-title">Customer Testimonials</h2>
+      <p class="section-sub">Verified reviews from shoppers nationwide</p>
+      <div id="reviews-grid" class="grid"></div>
+    </section>
+  </main>
+
+  <aside id="cart-drawer" class="drawer">
+    <div style="display:flex;justify-content:space-between;align-items:center;">
+      <h3>Your Shopping Bag</h3>
+      <button id="close-cart" style="background:none;border:none;font-size:1.5rem;cursor:pointer;">&times;</button>
+    </div>
+    <div id="cart-items" class="drawer-items"></div>
+    <div>
+      <p style="font-size:1.2rem;font-weight:700;margin-bottom:1rem;">Total: <span id="cart-total">₱0</span></p>
+      <button id="checkout-btn" class="btn" style="width:100%;">Proceed to GCash Checkout</button>
+    </div>
+  </aside>
+
+  <div id="checkout-modal" class="modal">
+    <div class="modal-content">
+      <div style="display:flex;justify-content:space-between;">
+        <h3>Secure GCash Checkout</h3>
+        <button id="close-checkout" style="background:none;border:none;font-size:1.5rem;cursor:pointer;">&times;</button>
+      </div>
+      <div class="gcash-box">
+        <strong>Pay via GCash / InstaPay</strong>
+        <img src="assets/gcash-qr.jpeg" alt="GCash QR Code Jade Pagnanawon">
+        <p><strong>Account Name:</strong> Jade Pagnanawon</p>
+        <p><strong>GCash Number:</strong> +63-918 644 5435</p>
+        <p><strong>Amount Due:</strong> <span id="checkout-total" style="color:#007dfe;font-weight:800;">₱0</span></p>
+      </div>
+      <form id="checkout-form">
+        <div class="form-group"><label>Full Name</label><input type="text" id="cust-name" required></div>
+        <div class="form-group"><label>Email Address</label><input type="email" id="cust-email" required></div>
+        <div class="form-group"><label>Mobile Number</label><input type="tel" id="cust-phone" required></div>
+        <div class="form-group"><label>Complete Delivery Address</label><textarea id="cust-address" rows="2" required></textarea></div>
+        <div class="form-group"><label>13-Digit GCash Reference Number</label><input type="text" id="gcash-ref" maxlength="13" placeholder="e.g. 9012345678901" required></div>
+        <button type="submit" class="btn" style="width:100%;background:#007dfe;">Confirm GCash Order</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="ai-widget">
+    <div id="ai-window" class="ai-window">
+      <div class="ai-header"><span>JadeBot AI Stylist</span><button id="ai-close" style="background:none;border:none;color:#fff;cursor:pointer;">&times;</button></div>
+      <div id="ai-messages" class="ai-messages"><div class="msg-bot">Hi! Ask me for outfit recommendations, sizing, or GCash payment help.</div></div>
+      <div class="ai-input"><input type="text" id="ai-text" placeholder="Ask JadeBot..."><button id="ai-send">Send</button></div>
+    </div>
+    <button id="ai-toggle" class="ai-toggle">AI Stylist & Help</button>
+  </div>
+
+  <footer>
+    <div class="footer-grid">
+      <div><h3>JADE STUDIO</h3><p>Curated Fashion Clothes, Footwear, Headwear, Accessories & Bags.</p></div>
+      <div><h4>Quick Links</h4><p><a href="products.html">Catalog</a> | <a href="about.html">About</a> | <a href="contact.html">Contact</a> | <a href="admin.html">Admin</a></p></div>
+      <div><h4>Official GCash</h4><p>Jade Pagnanawon<br>+63-918 644 5435</p></div>
+      <div class="social-links"><h4>Follow Us</h4><a href="https://facebook.com" target="_blank">Facebook</a><a href="https://instagram.com" target="_blank">Instagram</a><a href="https://tiktok.com" target="_blank">TikTok</a></div>
+    </div>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

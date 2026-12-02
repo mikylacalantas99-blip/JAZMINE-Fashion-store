@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shop All Products | JAZMINE Fashion Studio</title>
-  <meta name="description" content="Browse our complete collection of fashion clothes, footwear, headwear, accessories, and bags.">
+  <title>Shop Products | Jazmine</title>
+  <meta name="description" content="Browse Jazmine fashion clothes, footwear, headwear, accessories, and bags in Philippine Peso (₱).">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
   <header>
     <div class="nav-container">
-      <a href="index.html" class="logo">JADE<span>STUDIO</span></a>
+      <a href="index.html" class="logo">JAZ<span>MINE</span></a>
       <nav>
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="products.html" class="active">Shop</a></li>
-          <li><a href="about.html">About Us</a></li>
+          <li><a href="about.html">About Jazmine</a></li>
           <li><a href="contact.html">Contact</a></li>
           <li><button id="open-cart" class="cart-btn">Bag (<span class="cart-count">0</span>)</button></li>
         </ul>
@@ -24,8 +24,8 @@
   </header>
 
   <main class="container">
-    <h1 class="section-title">Shop Our Collection</h1>
-    <p class="section-sub">Filter by category and pay seamlessly with GCash</p>
+    <h1 class="section-title">Jazmine Store Catalog</h1>
+    <p class="section-sub">All prices are in Philippine Peso (₱ / PHP)</p>
 
     <div class="filters">
       <button class="filter-btn active" data-category="All">All</button>
@@ -39,7 +39,7 @@
     <div id="product-grid" class="grid"></div>
 
     <section style="margin-top:4rem;max-width:650px;margin-inline:auto;">
-      <h2 class="section-title">Leave a Customer Review</h2>
+      <h2 class="section-title">Write a Review for Jazmine</h2>
       <form id="review-form" style="background:#fff;padding:1.5rem;border-radius:12px;border:1px solid #e5e2dc;">
         <div class="form-group"><label>Your Name</label><input type="text" id="rev-name" required></div>
         <div class="form-group"><label>Rating</label>
@@ -57,12 +57,12 @@
 
   <aside id="cart-drawer" class="drawer">
     <div style="display:flex;justify-content:space-between;align-items:center;">
-      <h3>Your Shopping Bag</h3>
+      <h3>Jazmine Shopping Bag</h3>
       <button id="close-cart" style="background:none;border:none;font-size:1.5rem;cursor:pointer;">&times;</button>
     </div>
     <div id="cart-items" class="drawer-items"></div>
     <div>
-      <p style="font-size:1.2rem;font-weight:700;margin-bottom:1rem;">Total: <span id="cart-total">₱0</span></p>
+      <p style="font-size:1.2rem;font-weight:700;margin-bottom:1rem;">Total (PHP): <span id="cart-total">₱0.00</span></p>
       <button id="checkout-btn" class="btn" style="width:100%;">Proceed to GCash Checkout</button>
     </div>
   </aside>
@@ -70,15 +70,16 @@
   <div id="checkout-modal" class="modal">
     <div class="modal-content">
       <div style="display:flex;justify-content:space-between;">
-        <h3>Secure GCash Checkout</h3>
+        <h3>Jazmine GCash Payment</h3>
         <button id="close-checkout" style="background:none;border:none;font-size:1.5rem;cursor:pointer;">&times;</button>
       </div>
       <div class="gcash-box">
-        <strong>Pay via GCash / InstaPay</strong>
-        <img src="assets/gcash-qr.jpeg" alt="GCash QR Code Jade Pagnanawon">
-        <p><strong>Account Name:</strong> Jade Pagnanawon</p>
-        <p><strong>GCash Number:</strong> +63-918 644 5435</p>
-        <p><strong>Amount Due:</strong> <span id="checkout-total" style="color:#007dfe;font-weight:800;">₱0</span></p>
+        <strong>Scan GCash / InstaPay QR</strong>
+        <img src="assets/gcash-qr.jpeg" alt="Jazmine GCash QR Code">
+        <p><strong>GCash Name:</strong> Jade Pagnanawon (JA*E P.)</p>
+        <p><strong>Mobile No.:</strong> +63-918 644 5435</p>
+        <p><strong>User ID:</strong> ••••••••••••A5ZV18</p>
+        <p><strong>Amount Due (PHP):</strong> <span id="checkout-total" style="color:#007dfe;font-weight:800;">₱0.00</span></p>
       </div>
       <form id="checkout-form">
         <div class="form-group"><label>Full Name</label><input type="text" id="cust-name" required></div>
@@ -93,14 +94,14 @@
 
   <div class="ai-widget">
     <div id="ai-window" class="ai-window">
-      <div class="ai-header"><span>JadeBot AI Stylist</span><button id="ai-close" style="background:none;border:none;color:#fff;cursor:pointer;">&times;</button></div>
-      <div id="ai-messages" class="ai-messages"><div class="msg-bot">Need help choosing a bag or footwear size? Ask me!</div></div>
-      <div class="ai-input"><input type="text" id="ai-text" placeholder="Ask JadeBot..."><button id="ai-send">Send</button></div>
+      <div class="ai-header"><span>Jazmine AI Assistant</span><button id="ai-close" style="background:none;border:none;color:#fff;cursor:pointer;">&times;</button></div>
+      <div id="ai-messages" class="ai-messages"><div class="msg-bot">Need help with items, Peso totals, or GCash? Ask Jazmine AI!</div></div>
+      <div class="ai-input"><input type="text" id="ai-text" placeholder="Ask Jazmine AI..."><button id="ai-send">Send</button></div>
     </div>
-    <button id="ai-toggle" class="ai-toggle">AI Stylist & Help</button>
+    <button id="ai-toggle" class="ai-toggle">Jazmine AI Help</button>
   </div>
 
-  <footer><div class="footer-grid"><div><h3>JADE STUDIO</h3><p>Founded by Jade Pagnanawon.</p></div></div></footer>
+  <footer><div class="footer-grid"><div><h3>JAZMINE</h3><p>GCash: Jade Pagnanawon (+63-918 644 5435)</p></div></div></footer>
   <script src="js/app.js"></script>
 </body>
 </html>
